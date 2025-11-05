@@ -1,0 +1,45 @@
+{
+    // Python настройки для проекта DataBase_6KX_6NX
+
+    // Добавляем папку scripts в пути поиска модулей для Pylance
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/scripts"
+    ],
+
+    // Уровень проверки типов (можно изменить на "strict" для более строгой проверки)
+    "python.analysis.typeCheckingMode": "basic",
+
+    // Автоматическое определение виртуального окружения
+    "python.terminal.activateEnvironment": true,
+
+    // Форматирование кода
+    "editor.formatOnSave": false,
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.python",
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    },
+
+    // Исключаем из поиска
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        "**/*.pyo": true,
+        "**/*.egg-info": true
+    },
+
+    // Исключаем из наблюдения (для производительности)
+    "files.watcherExclude": {
+        "**/__pycache__/**": true,
+        "**/logs/**": true,
+        "**/database/**": true,
+        "**/test_data/**": true
+    },
+
+    // Настройки для Python тестирования
+    "python.testing.pytestEnabled": false,
+    "python.testing.unittestEnabled": false,
+
+    // Логирование (полезно для отладки)
+    "python.languageServer": "Pylance"
+}

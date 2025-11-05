@@ -1,0 +1,79 @@
+{
+    // Конфигурация отладки для VS Code
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Main Application",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--help"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/scripts"
+            },
+            "justMyCode": true
+        },
+        {
+            "name": "Python: Init Database",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--init"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/scripts"
+            }
+        },
+        {
+            "name": "Python: Import All Data",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--import-all"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/scripts"
+            }
+        },
+        {
+            "name": "Python: Database Info",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--info"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/scripts"
+            }
+        },
+        {
+            "name": "Python: Integration Tests",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/test_integration.py",
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/scripts"
+            }
+        },
+        {
+            "name": "Python: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/scripts"
+            }
+        }
+    ]
+}

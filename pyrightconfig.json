@@ -1,0 +1,27 @@
+{
+  "include": [
+    "main.py",
+    "test_integration.py",
+    "scripts/**/*.py"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "**/node_modules",
+    "**/.venv",
+    "**/venv",
+    "logs",
+    "database",
+    "test_data"
+  ],
+  "extraPaths": [
+    "./scripts"
+  ],
+  "pythonVersion": "3.8",
+  "pythonPlatform": "Windows",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": true,
+  "reportMissingTypeStubs": false,
+  "reportUnusedImport": "warning",
+  "reportUnusedVariable": "warning",
+  "reportDuplicateImport": "warning"
+}

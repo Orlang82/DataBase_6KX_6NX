@@ -1,0 +1,13 @@
+# Core dependencies
+pandas>=2.0.0
+openpyxl>=3.1.0
+pyyaml>=6.0
+rich>=13.0.0
+python-dateutil>=2.8.0
+
+# Standard library (no need to install):
+# - sqlite3 (встроенный в Python)
+# - logging
+# - argparse
+# - pathlib
+# - datetime
